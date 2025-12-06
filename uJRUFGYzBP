@@ -1,0 +1,52 @@
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+ages = [18, 25, 30, 22, 27]
+
+random.shuffle(names)
+random.shuffle(ages)
+
+for name, age in zip(names, ages):
+    print(f'{name} is {age} years old.') 
+
+result = random.choice(['Win', 'Lose'])
+if result == 'Win':
+    print('Congratulations! You win!')
+else:
+    print('Better luck next time!') 
+
+number = random.randint(1, 100)
+if number % 2 == 0:
+    print(f'{number} is an even number.')
+else:
+    print(f'{number} is an odd number.') 
+
+grades = {'Alice': 'A', 'Bob': 'B', 'Charlie': 'C', 'David': 'D', 'Eve': 'F'}
+student = random.choice(list(grades.keys()))
+grade = grades[student]
+print(f'{student} got a grade of {grade}.') 
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+color = random.choice(colors)
+print(f'The color chosen is {color}.') 
+
+numbers = [1, 2, 3, 4, 5]
+random_numbers = random.sample(numbers, 3)
+print(f'Randomly selected numbers: {random_numbers}.') 
+
+words = ['hello', 'world', 'python', 'programming', 'code']
+random_word = random.choice(words)
+print(f'The random word is: {random_word}.') 
+
+operations = ['add', 'subtract', 'multiply', 'divide']
+operation = random.choice(operations)
+print(f'The operation selected is {operation}.') 
+
+phrase = 'Hello, this is a random sentence.'
+words = phrase.split()
+random.shuffle(words)
+random_sentence = ' '.join(words)
+print(f'Randomly shuffled sentence: {random_sentence}.') 
+
+luck = random.uniform(0, 1)
+print(f'Your luck today is {luck}.') 
